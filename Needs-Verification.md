@@ -1,7 +1,5 @@
-# Needs verification
+# Discovery reconciliation
 
-All suggestions are retained. These entries are not yet endorsed as verified games.
+Published catalog: 318 unique records. Unresolved new candidates: 0. Unresolved does not mean nonexistent.
 
-| Game | Recommendation | Steam | Reviews | Release | Status |
-|:--|:--:|:--:|--:|:--|:--|
 
