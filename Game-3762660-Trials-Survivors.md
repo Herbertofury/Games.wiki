@@ -10,15 +10,13 @@ Fight through endless hordes in trials bestowed by constellation patrons. Upgrad
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 85.1% |
+| Review count | 549 |
 | Steam release date | Jun 8, 2026 |
 | Status | Early Access |
 | Developers | Angry wisp |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

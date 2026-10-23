@@ -10,15 +10,15 @@ Hell Forge is a retro roguelite survivor where you battle endless monsters to mi
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 84.0% |
+| Review count | 25 |
 | Steam release date | Mar 4, 2026 |
 | Status | Released |
 | Developers | Gaby Rla |
 | US price snapshot | $3.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

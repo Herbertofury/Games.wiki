@@ -9,16 +9,14 @@ Tiny Rogues is a challenging fantasy rogue-lite bullet-hell dungeon crawler with
 | Field | Value |
 |:--|:--|
 | Collection | Action roguelites |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 96.0% |
+| Review count | 10,814 |
 | Steam release date | Sep 23, 2022 |
 | Status | Early Access |
 | Developers | RubyDev |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

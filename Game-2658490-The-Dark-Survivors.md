@@ -10,15 +10,15 @@ This game combines survival, Diablo-like elements and randomness in a rogue-lite
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 80.0% |
+| Review count | 25 |
 | Steam release date | Feb 10, 2024 |
 | Status | Released |
 | Developers | ByDesignk |
 | US price snapshot | $0.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

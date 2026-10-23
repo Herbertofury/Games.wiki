@@ -10,15 +10,13 @@ Fight To The Death is a roguelite game where you enter an arena filled with hund
 |:--|:--|
 | Collection | Myth & magic |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 74.8% |
+| Review count | 119 |
 | Steam release date | Oct 23, 2024 |
 | Status | Released |
 | Developers | Amrita |
 | US price snapshot | $2.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

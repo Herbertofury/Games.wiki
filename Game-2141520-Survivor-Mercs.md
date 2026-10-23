@@ -10,15 +10,13 @@ Purge the billionaires' robot army with your Merc squad! Fast-paced twin-stick a
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 73.9% |
+| Review count | 176 |
 | Steam release date | Apr 30, 2026 |
 | Status | Released |
 | Developers | Wolpertinger Games |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

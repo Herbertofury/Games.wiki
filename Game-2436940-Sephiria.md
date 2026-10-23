@@ -9,16 +9,14 @@ Save Bunnyville from a doomed fate: a top-down action/RPG roguelite from the mak
 | Field | Value |
 |:--|:--|
 | Collection | Action roguelites |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 94.5% |
+| Review count | 13,504 |
 | Steam release date | Jul 31, 2026 |
 | Status | Released |
 | Developers | TEAM HORAY |
 | US price snapshot | $17.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

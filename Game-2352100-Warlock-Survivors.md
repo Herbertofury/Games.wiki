@@ -10,15 +10,15 @@ The hordes of chaos never stop, to survive the Warlocks War you need powerful sk
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 0.0% |
+| Review count | 2 |
 | Steam release date | Feb 26, 2026 |
 | Status | Released |
 | Developers | XPHUNT |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

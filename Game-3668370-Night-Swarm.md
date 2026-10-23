@@ -10,15 +10,13 @@ Claim your throne as Vampire Lord in this survivors-like. Each run is another st
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 79.7% |
+| Review count | 1,287 |
 | Steam release date | Dec 4, 2025 |
 | Status | Released |
 | Developers | Fubu Games |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -10,15 +10,13 @@ You are a disease. Infect the human body as a lone pathogen in this cellular rog
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 93.2% |
+| Review count | 4,969 |
 | Steam release date | Jul 16, 2026 |
 | Status | Released |
 | Developers | Aberrant Labs |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

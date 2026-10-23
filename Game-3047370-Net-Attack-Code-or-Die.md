@@ -10,15 +10,13 @@ CODE OR DIE! Hack enemy systems & survive the security response by engineering l
 |:--|:--|
 | Collection | Offbeat hybrids |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 80.0% |
+| Review count | 561 |
 | Steam release date | Mar 12, 2026 |
 | Status | Released |
 | Developers | ByteRockers' Games |
 | US price snapshot | $7.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

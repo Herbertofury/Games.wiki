@@ -9,16 +9,14 @@ Fallen hero of the Wild West, you’re wanted and in disgrace! Grab your guns, s
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 87.8% |
+| Review count | 3,034 |
 | Steam release date | Sep 8, 2023 |
 | Status | Released |
 | Developers | OptizOnion |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ Blast hordes of alien ships into junk. Collect the scrap to upgrade your ship in
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 88.7% |
+| Review count | 626 |
 | Steam release date | Oct 21, 2022 |
 | Status | Released |
 | Developers | 8BitSkull |
 | US price snapshot | $3.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -10,15 +10,13 @@ Traverse the depths of Hell and beat its toughest demons on your way to Heaven i
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 91.1% |
+| Review count | 2,070 |
 | Steam release date | Jul 16, 2026 |
 | Status | Early Access |
 | Developers | AstralShift |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

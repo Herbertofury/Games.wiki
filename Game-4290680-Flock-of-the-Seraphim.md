@@ -10,15 +10,13 @@ Exorcise hordes of demons using gun-wielding nuns and angels in this survivors-l
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 84.7% |
+| Review count | 196 |
 | Steam release date | Aug 13, 2026 |
 | Status | Released |
 | Developers | GuuchanDev |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

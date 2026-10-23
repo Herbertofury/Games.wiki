@@ -10,15 +10,13 @@ COMBINE WEAPONS in the microscopic shooter with macroscopic depth. BUILD YOUR NA
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 94.3% |
+| Review count | 526 |
 | Steam release date | Oct 11, 2026 |
 | Status | Released |
 | Developers | Alpherior |
 | US price snapshot | $10.39 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

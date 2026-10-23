@@ -9,16 +9,14 @@
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 82.8% |
+| Review count | 3,422 |
 | Steam release date | Sep 15, 2025 |
 | Status | Released |
 | Developers | VaMP He |
 | US price snapshot | $12.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

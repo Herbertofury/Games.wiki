@@ -10,15 +10,13 @@ Tame monsters! Slay waves of enemy hordes! Explore fantasy lands! Wildkeepers Ri
 |:--|:--|
 | Collection | Myth & magic |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 79.1% |
+| Review count | 129 |
 | Steam release date | Oct 23, 2025 |
 | Status | Released |
 | Developers | Lioncode Games |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

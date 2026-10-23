@@ -10,15 +10,13 @@ A bullet heaven roguelike where you assume the role of the steward of ghosts bou
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 76.5% |
+| Review count | 102 |
 | Steam release date | Oct 24, 2024 |
 | Status | Released |
 | Developers | Radhood, Conradical Games |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

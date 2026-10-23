@@ -9,16 +9,14 @@ Play as your favorite Vtubers from Hololive! Fight, explore, and clear your way 
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 99.0% |
+| Review count | 40,898 |
 | Steam release date | Aug 16, 2023 |
 | Status | Released |
 | Developers | KayAnimate |
 | US price snapshot | Free |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

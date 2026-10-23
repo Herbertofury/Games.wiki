@@ -10,15 +10,13 @@ Beware, Monsters are Coming! In this Tower-Survivor rogue-lite, you protect an e
 |:--|:--|
 | Collection | Offbeat hybrids |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 79.8% |
+| Review count | 2,933 |
 | Steam release date | Nov 20, 2025 |
 | Status | Released |
 | Developers | Ludogram |
 | US price snapshot | $8.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

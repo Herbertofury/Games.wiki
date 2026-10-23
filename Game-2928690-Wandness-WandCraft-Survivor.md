@@ -10,15 +10,13 @@ Craft wands, create synergies, battle monsters, and survive. Dive into the depth
 |:--|:--|
 | Collection | Myth & magic |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 76.0% |
+| Review count | 125 |
 | Steam release date | Sep 11, 2025 |
 | Status | Released |
 | Developers | Knight Owl Games, Binary Lunar |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

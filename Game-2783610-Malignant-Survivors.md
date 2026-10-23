@@ -10,15 +10,13 @@
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 63.3% |
+| Review count | 313 |
 | Steam release date | Feb 13, 2024 |
 | Status | Released |
 | Developers | Eren Aydin |
 | US price snapshot | $0.69 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ Bloodshed is a Roguelite Survivors FPS; an exhilarating fusion of Roguelite elem
 | Field | Value |
 |:--|:--|
 | Collection | First-person action |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 84.5% |
+| Review count | 2,033 |
 | Steam release date | May 22, 2025 |
 | Status | Released |
 | Developers | com8com1 Software |
 | US price snapshot | $1.55 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

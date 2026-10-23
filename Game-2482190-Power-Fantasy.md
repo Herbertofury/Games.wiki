@@ -10,15 +10,13 @@ Survive hordes of blood hungry enemies and hope for the best upgrades while you 
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 86.2% |
+| Review count | 645 |
 | Steam release date | Dec 4, 2025 |
 | Status | Released |
 | Developers | Lava Lamb Games |
 | US price snapshot | Free |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

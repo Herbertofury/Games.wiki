@@ -8,7 +8,7 @@
 
 Start with **[Roguelites](Roguelites)**: survivors-likes, dark fantasy, bullet heavens, active-combat roguelites, and a clearly separated shelf of adjacent loot-driven action RPGs.
 
-Steam snapshot: **2026-10-23T03:17:40.932701+00:00**. **169 verified identities**, **1 awaiting verification**. Prices are US snapshots, not live quotes.
+Steam snapshot: **2026-10-23T03:53:44.446117+00:00**. **170 verified identities**, **0 awaiting verification**. Prices are US snapshots, not live quotes.
 
 | Explore | What is inside |
 |:--|:--|

@@ -9,16 +9,14 @@ Embark on a thrilling journey in God of Weapons, an action roguelike where you m
 | Field | Value |
 |:--|:--|
 | Collection | Loot-driven ARPGs |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 84.0% |
+| Review count | 5,272 |
 | Steam release date | Sep 12, 2023 |
 | Status | Released |
 | Developers | Archmage Games Studio |
 | US price snapshot | $5.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

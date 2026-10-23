@@ -10,15 +10,13 @@ Vanquish an onslaught of monsters in this 3D action survivorslike from the creat
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 74.4% |
+| Review count | 270 |
 | Steam release date | Feb 12, 2026 |
 | Status | Released |
 | Developers | Hyperstrange |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

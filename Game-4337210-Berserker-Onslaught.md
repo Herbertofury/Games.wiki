@@ -9,16 +9,14 @@
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 6/10 |
+| Steam positive reviews | 64.2% |
+| Review count | 394 |
 | Steam release date | May 20, 2026 |
 | Status | Released |
 | Developers | Team Kernel |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

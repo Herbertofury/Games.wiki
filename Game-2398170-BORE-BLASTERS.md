@@ -10,15 +10,13 @@ Blast through rocks with your machine gun drill. Collect rare gems, ores and anc
 |:--|:--|
 | Collection | Offbeat hybrids |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 80.7% |
+| Review count | 772 |
 | Steam release date | Mar 8, 2024 |
 | Status | Released |
 | Developers | 8BitSkull |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

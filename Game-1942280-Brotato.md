@@ -9,16 +9,14 @@ Brotato is a top-down arena shooter roguelite where you play a potato wielding u
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 95.9% |
+| Review count | 120,049 |
 | Steam release date | Jun 23, 2023 |
 | Status | Released |
 | Developers | Blobfish |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

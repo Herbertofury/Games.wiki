@@ -10,15 +10,15 @@ Can you survive 20 minutes? Rift Rangers is roguelite, sentai-heavy, and bullet-
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 87.2% |
+| Review count | 39 |
 | Steam release date | May 24, 2023 |
 | Status | Released |
 | Developers | Nightmarket Games |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

@@ -9,16 +9,14 @@ Hunt during the day, be hunted during the NIGHT! Scarlet Tower is a gothic horro
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 81.3% |
+| Review count | 2,399 |
 | Steam release date | Mar 25, 2024 |
 | Status | Released |
 | Developers | Pyxeralia LLC |
 | US price snapshot | $2.49 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

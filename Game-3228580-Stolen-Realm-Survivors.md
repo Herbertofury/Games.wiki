@@ -9,16 +9,14 @@ An online co-op survivor-like auto-shooter set in the world of Stolen Realm. Bat
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 6/10 |
+| Steam positive reviews | 63.9% |
+| Review count | 166 |
 | Steam release date | May 7, 2026 |
 | Status | Released |
 | Developers | Burst2Flame Games |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

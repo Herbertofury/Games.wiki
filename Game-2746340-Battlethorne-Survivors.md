@@ -10,15 +10,15 @@ Defeat the Reaper's minions as you battle through forts, forests and castles in 
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 75.0% |
+| Review count | 8 |
 | Steam release date | Mar 29, 2024 |
 | Status | Released |
 | Developers | Primarch Interactive |
 | US price snapshot | $3.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

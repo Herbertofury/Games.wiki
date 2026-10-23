@@ -9,16 +9,16 @@ Embark on a hellish road trip around the Roman Empire. From Teutoburg to Rome, s
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 6/10 |
+| Steam positive reviews | 66.7% |
+| Review count | 33 |
 | Steam release date | Apr 19, 2026 |
 | Status | Released |
 | Developers | SuperStructureGames |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

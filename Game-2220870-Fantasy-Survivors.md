@@ -9,16 +9,14 @@ A bullet heaven where you defeat thousands of creatures, unlocking characters an
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 86.9% |
+| Review count | 259 |
 | Steam release date | May 1, 2024 |
 | Status | Released |
 | Developers | ButtonSoft |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

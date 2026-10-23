@@ -9,16 +9,14 @@ Archons is a Roguelite/Survivor game where you control two characters, the Archo
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 92.6% |
+| Review count | 443 |
 | Steam release date | Dec 6, 2024 |
 | Status | Released |
 | Developers | BulletHell Studios |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

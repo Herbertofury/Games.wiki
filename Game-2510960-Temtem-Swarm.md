@@ -10,15 +10,13 @@ Can you Survive the Swarm? Unlock mighty abilities and upgrades, find and collec
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 78.5% |
+| Review count | 2,771 |
 | Steam release date | Apr 2, 2026 |
 | Status | Released |
 | Developers | Crema, GGTech Studios |
 | US price snapshot | $12.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

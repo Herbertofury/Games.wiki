@@ -10,15 +10,13 @@ Unleash mighty Champions in this thrilling co-op bullet heaven. Shift into battl
 |:--|:--|
 | Collection | Myth & magic |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 77.4% |
+| Review count | 230 |
 | Steam release date | Jun 21, 2024 |
 | Status | Released |
 | Developers | SRG Studios |
 | US price snapshot | $11.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

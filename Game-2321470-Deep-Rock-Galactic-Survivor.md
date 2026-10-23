@@ -9,16 +9,14 @@ DEEP ROCK GALACTIC: SURVIVOR is a single player survivor-like auto-shooter. Take
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 86.2% |
+| Review count | 48,601 |
 | Steam release date | Sep 17, 2025 |
 | Status | Released |
 | Developers | Funday Games |
 | US price snapshot | $12.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

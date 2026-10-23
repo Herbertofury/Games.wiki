@@ -10,15 +10,13 @@ Blending deep Action RPG buildcrafting with roguelite action, Striving for Light
 |:--|:--|
 | Collection | Loot-driven ARPGs |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 79.4% |
+| Review count | 243 |
 | Steam release date | Jul 11, 2025 |
 | Status | Released |
 | Developers | Igniting Spark Games |
 | US price snapshot | $17.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

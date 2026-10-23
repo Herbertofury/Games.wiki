@@ -9,16 +9,14 @@ Gear up for a battle through hell in this roguelite Bullet Heaven Arena Autoshoo
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 88.0% |
+| Review count | 1,996 |
 | Steam release date | Jun 8, 2026 |
 | Status | Early Access |
 | Developers | Dark Jay Studio |
 | US price snapshot | $11.50 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ Time Wasters is a space shooter bullet heaven roguelite. Equip and upgrade weapo
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 88.3% |
+| Review count | 2,625 |
 | Steam release date | Sep 25, 2023 |
 | Status | Released |
 | Developers | Proton Studio |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ Nova Drift distills the mechanical depth and strategy of an ARPG into classic ar
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 95.6% |
+| Review count | 14,690 |
 | Steam release date | Aug 12, 2024 |
 | Status | Released |
 | Developers | Chimeric |
 | US price snapshot | $17.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ In Sea of Survivors, you can sail your ship in any direction but you can never s
 | Field | Value |
 |:--|:--|
 | Collection | Offbeat hybrids |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 81.4% |
+| Review count | 419 |
 | Steam release date | Oct 18, 2023 |
 | Status | Early Access |
 | Developers | Nah Yeah Games |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

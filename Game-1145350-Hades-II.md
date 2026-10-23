@@ -9,16 +9,14 @@ Battle beyond the Underworld using dark sorcery to take on the Titan of Time in 
 | Field | Value |
 |:--|:--|
 | Collection | Action roguelites |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 95.7% |
+| Review count | 124,458 |
 | Steam release date | Sep 25, 2025 |
 | Status | Released |
 | Developers | Supergiant Games |
 | US price snapshot | $29.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

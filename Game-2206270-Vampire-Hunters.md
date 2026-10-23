@@ -9,16 +9,14 @@ To hunt vampires, you'll need guns. Lots of guns. Mow down hordes of undead crea
 | Field | Value |
 |:--|:--|
 | Collection | First-person action |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 89.8% |
+| Review count | 2,238 |
 | Steam release date | Oct 30, 2024 |
 | Status | Released |
 | Developers | Gamecraft Studios |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

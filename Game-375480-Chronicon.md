@@ -9,16 +9,14 @@ Use the magical device known as the Chronicon to travel into the souls and memor
 | Field | Value |
 |:--|:--|
 | Collection | Loot-driven ARPGs |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 94.0% |
+| Review count | 9,778 |
 | Steam release date | Aug 21, 2020 |
 | Status | Released |
 | Developers | Subworld |
 | US price snapshot | $13.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

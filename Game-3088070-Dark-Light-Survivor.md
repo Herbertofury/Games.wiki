@@ -10,15 +10,13 @@ Dark Light: Survivor is a dark sci-fi action roguelike with ARPG loot and third-
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 76.0% |
+| Review count | 383 |
 | Steam release date | May 14, 2026 |
 | Status | Early Access |
 | Developers | Mirari&Co. |
 | US price snapshot | $16.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

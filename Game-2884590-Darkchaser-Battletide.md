@@ -10,15 +10,13 @@ Darkchaser: Battletide is a Bullet Heaven game where you play as a hero in a mon
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 77.0% |
+| Review count | 100 |
 | Steam release date | Dec 5, 2024 |
 | Status | Released |
 | Developers | DB Studio |
 | US price snapshot | $5.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

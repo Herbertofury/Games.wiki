@@ -9,16 +9,14 @@ BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite. B
 | Field | Value |
 |:--|:--|
 | Collection | Offbeat hybrids |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 95.2% |
+| Review count | 27,730 |
 | Steam release date | Oct 15, 2025 |
 | Status | Released |
 | Developers | Kenny Sun and Friends |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

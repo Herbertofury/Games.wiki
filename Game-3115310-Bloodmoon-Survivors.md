@@ -9,16 +9,16 @@ You are a Lunar Knight of the blood moon, and tonight is your night. It's time f
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 100.0% |
+| Review count | 37 |
 | Steam release date | Aug 4, 2026 |
 | Status | Released |
 | Developers | Nicholas Evelson |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

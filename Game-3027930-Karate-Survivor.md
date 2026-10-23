@@ -9,16 +9,14 @@ Become a martial arts master in this survivor-like roguelite inspired by action 
 | Field | Value |
 |:--|:--|
 | Collection | Offbeat hybrids |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 85.0% |
+| Review count | 3,437 |
 | Steam release date | Oct 30, 2024 |
 | Status | Released |
 | Developers | Alawar |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

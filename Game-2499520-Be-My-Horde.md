@@ -9,16 +9,14 @@ Be My Horde is a roguelite survivor where your minions fight for you. Become a f
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 85.2% |
+| Review count | 2,141 |
 | Steam release date | Jun 18, 2024 |
 | Status | Early Access |
 | Developers | Polished Games |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

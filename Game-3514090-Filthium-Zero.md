@@ -10,15 +10,15 @@ Filthium Zero is a compact action roguelite experience featuring a mix of vertic
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 91.9% |
+| Review count | 37 |
 | Steam release date | Mar 12, 2026 |
 | Status | Released |
 | Developers | NoiseHum Games |
 | US price snapshot | $1.79 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

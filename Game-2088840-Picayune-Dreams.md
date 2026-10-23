@@ -9,16 +9,14 @@ Picayune Dreams is a roguelike blend of bullet heaven horde survival, and bullet
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 98.9% |
+| Review count | 4,718 |
 | Steam release date | Dec 4, 2023 |
 | Status | Released |
 | Developers | Stepford, Andyland, milkypossum |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

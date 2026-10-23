@@ -9,16 +9,14 @@ Mow down thousands of night creatures and survive until dawn! Vampire Survivors 
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 98.3% |
+| Review count | 266,668 |
 | Steam release date | Oct 20, 2022 |
 | Status | Released |
 | Developers | poncle |
 | US price snapshot | $3.74 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

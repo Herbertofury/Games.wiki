@@ -10,15 +10,15 @@ Pixel Survivors: Defense is a roguelite tower defense game. Stand your ground as
 |:--|:--|
 | Collection | Offbeat hybrids |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 87.2% |
+| Review count | 86 |
 | Steam release date | Oct 13, 2026 |
 | Status | Released |
 | Developers | Amrita |
 | US price snapshot | $2.39 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

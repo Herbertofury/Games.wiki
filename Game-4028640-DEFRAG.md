@@ -10,15 +10,13 @@ DEFRAG is a game about cleansing corrupted sectors and refining them through opt
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 94.1% |
+| Review count | 575 |
 | Steam release date | Nov 12, 2025 |
 | Status | Released |
 | Developers | BlueDot Studio |
 | US price snapshot | $1.79 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

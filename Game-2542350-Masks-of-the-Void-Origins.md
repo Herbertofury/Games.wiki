@@ -10,15 +10,13 @@ You don't carry a weapon. You are the weapon. Rip stone from the earth and hurl 
 |:--|:--|
 | Collection | Action roguelites |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 97.4% |
+| Review count | 117 |
 | Steam release date | Mar 6, 2026 |
 | Status | Released |
 | Developers | ROLLDBOX GAMES |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

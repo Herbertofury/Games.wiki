@@ -9,16 +9,14 @@ Thousands of enemies. One survivor. Fight like a demigod, build deadly defenses,
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 82.0% |
+| Review count | 1,726 |
 | Steam release date | Jul 29, 2025 |
 | Status | Released |
 | Developers | Dark Point Games |
 | US price snapshot | $8.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

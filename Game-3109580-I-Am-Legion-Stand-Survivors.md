@@ -9,16 +9,14 @@ Summon your stands and brawl it out! Dive into the thrill of mowing down enemies
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 82.2% |
+| Review count | 2,611 |
 | Steam release date | Mar 6, 2025 |
 | Status | Released |
 | Developers | JA Game Studio |
 | US price snapshot | $8.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -10,15 +10,13 @@ Slash and survive a typical workday as Dracula's overworked and underappreciated
 |:--|:--|
 | Collection | Zombies & horror |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 78.4% |
+| Review count | 898 |
 | Steam release date | Sep 20, 2023 |
 | Status | Released |
 | Developers | Mega Cat Studios |
 | US price snapshot | $0.74 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

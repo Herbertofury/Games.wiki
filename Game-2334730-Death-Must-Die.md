@@ -9,16 +9,14 @@ Descend the nether in search of Death himself! Choose from God-given powers to s
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 90.1% |
+| Review count | 21,810 |
 | Steam release date | Nov 14, 2023 |
 | Status | Early Access |
 | Developers | Realm Archive |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

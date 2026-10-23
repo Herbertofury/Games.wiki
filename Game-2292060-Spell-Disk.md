@@ -9,16 +9,14 @@ Build unique synergy spell combos to destroy the hordes of monsters and bosses i
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 89.1% |
+| Review count | 980 |
 | Steam release date | Mar 1, 2024 |
 | Status | Released |
 | Developers | Sunpeak Games |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

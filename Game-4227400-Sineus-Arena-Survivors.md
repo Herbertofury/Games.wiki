@@ -10,15 +10,13 @@ Fight hordes and defend your Stronghold in a bullet heaven survivor-like with co
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 77.5% |
+| Review count | 1,345 |
 | Steam release date | Jun 22, 2026 |
 | Status | Released |
 | Developers | Sineus Games |
 | US price snapshot | $10.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

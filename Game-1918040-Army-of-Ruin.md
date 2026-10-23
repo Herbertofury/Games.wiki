@@ -9,16 +9,14 @@ Wreak havoc on countless foes with mighty weapons and deadly spells! Enhance you
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 87.9% |
+| Review count | 2,833 |
 | Steam release date | Jun 8, 2023 |
 | Status | Released |
 | Developers | Milkstone Studios |
 | US price snapshot | $7.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

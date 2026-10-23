@@ -9,16 +9,14 @@ Vital Shell is a single player top-down arena shooter that puts you in control o
 | Field | Value |
 |:--|:--|
 | Collection | Sci-fi & machines |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 96.8% |
+| Review count | 1,869 |
 | Steam release date | Jan 7, 2026 |
 | Status | Released |
 | Developers | MarvinWizard |
 | US price snapshot | $4.79 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

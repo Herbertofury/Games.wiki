@@ -10,15 +10,13 @@ Hunt down huge hordes of droids, absorb their cores and become the strongest cyb
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 75.2% |
+| Review count | 113 |
 | Steam release date | Jan 25, 2024 |
 | Status | Released |
 | Developers | IcyQuill |
 | US price snapshot | $5.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

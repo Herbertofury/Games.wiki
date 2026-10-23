@@ -10,15 +10,15 @@ Decimate thousands of demons on All Hallows' Eve to protect your infernal home. 
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 73.7% |
+| Review count | 57 |
 | Steam release date | Oct 31, 2023 |
 | Status | Released |
 | Developers | Radhood, Conradical Games |
 | US price snapshot | $1.49 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

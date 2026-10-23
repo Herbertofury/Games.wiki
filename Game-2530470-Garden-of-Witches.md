@@ -10,15 +10,13 @@ Garden of Witches is a cute roguelike action game full of danger. Help the prota
 |:--|:--|
 | Collection | Action roguelites |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 92.6% |
+| Review count | 2,240 |
 | Steam release date | Aug 28, 2026 |
 | Status | Released |
 | Developers | Team Tapas |
 | US price snapshot | $18.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

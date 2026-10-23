@@ -9,16 +9,14 @@ A mini topdown action roguelike with chaotic spell-slinging hack-n-slash combat.
 | Field | Value |
 |:--|:--|
 | Collection | Myth & magic |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 90.5% |
+| Review count | 682 |
 | Steam release date | May 15, 2026 |
 | Status | Released |
 | Developers | Regal Pigeon |
 | US price snapshot | $2.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

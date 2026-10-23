@@ -10,15 +10,15 @@ Survive waves of enemies in this horde survival roguelite. Unleash devastating s
 |:--|:--|
 | Collection | Myth & magic |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 76.5% |
+| Review count | 98 |
 | Steam release date | Oct 23, 2025 |
 | Status | Released |
 | Developers | Red Horde Games |
 | US price snapshot | $3.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

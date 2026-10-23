@@ -10,15 +10,13 @@ Desktop Survivors 98 is a chaotic roguelite dungeon crawler that unfolds right o
 |:--|:--|
 | Collection | Offbeat hybrids |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 95.2% |
+| Review count | 1,425 |
 | Steam release date | May 20, 2025 |
 | Status | Released |
 | Developers | Brandon Hesslau |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

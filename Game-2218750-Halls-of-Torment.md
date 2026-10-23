@@ -9,16 +9,14 @@ Slay hordes of terrifying monsters in this horde survival roguelite. Descend int
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 95.3% |
+| Review count | 31,988 |
 | Steam release date | Sep 24, 2024 |
 | Status | Released |
 | Developers | Chasing Carrots |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

@@ -9,16 +9,14 @@ Maze Mice is a bullet heaven roguelite where time only moves when you move. Coll
 | Field | Value |
 |:--|:--|
 | Collection | Offbeat hybrids |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 8/10 |
+| Steam positive reviews | 87.9% |
+| Review count | 339 |
 | Steam release date | Jul 11, 2025 |
 | Status | Released |
 | Developers | TrampolineTales |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

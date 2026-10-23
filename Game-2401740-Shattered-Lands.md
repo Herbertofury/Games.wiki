@@ -10,15 +10,15 @@ One Game, Three Modes Survivor Mode: Frenetic Combat, Endless Loot Hunts Auto Ch
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 6/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 57.1% |
+| Review count | 7 |
 | Steam release date | Jul 12, 2025 |
 | Status | Released |
 | Developers | VoidStudio |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

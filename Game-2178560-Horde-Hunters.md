@@ -9,16 +9,14 @@ Horde Hunters is an objective-driven bullet heaven roguelite where you build pow
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 87.7% |
+| Review count | 106 |
 | Steam release date | Apr 10, 2025 |
 | Status | Released |
 | Developers | Antti Vaihia |
 | US price snapshot | $6.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

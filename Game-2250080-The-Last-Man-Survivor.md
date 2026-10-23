@@ -9,16 +9,14 @@ The Last Man Survivor is a gloomy roguelike in which you have to fight tons of e
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 6/10 |
+| Steam positive reviews | 69.1% |
+| Review count | 301 |
 | Steam release date | Apr 17, 2025 |
 | Status | Released |
 | Developers | Renderise |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

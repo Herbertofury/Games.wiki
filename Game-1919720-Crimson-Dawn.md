@@ -9,16 +9,14 @@ Crimson Dawn is a roguelite horde survival game with RPG elements. Recruit merce
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 6/10 |
+| Steam positive reviews | 64.4% |
+| Review count | 382 |
 | Steam release date | Apr 11, 2023 |
 | Status | Released |
 | Developers | Purple Lake |
 | US price snapshot | $3.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

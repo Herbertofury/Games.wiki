@@ -10,15 +10,15 @@ Condemned to Hell against your will, eviscerate hordes of demons to reach the Da
 |:--|:--|
 | Collection | Dark fantasy |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 85.7% |
+| Review count | 28 |
 | Steam release date | Sep 30, 2025 |
 | Status | Early Access |
 | Developers | King's Crown Studio |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

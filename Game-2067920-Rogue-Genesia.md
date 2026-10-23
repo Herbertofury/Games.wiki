@@ -9,16 +9,14 @@ Walk upon a new world and slay foes endangering it. Rogue : Genesia is an action
 | Field | Value |
 |:--|:--|
 | Collection | Dark fantasy |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 10/10 |
+| Steam positive reviews | 90.0% |
+| Review count | 8,681 |
 | Steam release date | Mar 7, 2025 |
 | Status | Released |
 | Developers | Ouadi Huard |
 | US price snapshot | $14.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

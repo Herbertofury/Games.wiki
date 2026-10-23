@@ -16,9 +16,9 @@ Horde-survival roguelite: auto-firing weapons, screens full of enemies, one ligh
 | Status | Released |
 | Developers | AGAMED GAMES |
 | US price snapshot | $1.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 

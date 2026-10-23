@@ -10,15 +10,13 @@ Sci-fantasy themed roguelite horde survival game with RPG elements. Choose your 
 |:--|:--|
 | Collection | Sci-fi & machines |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 72.0% |
+| Review count | 410 |
 | Steam release date | May 9, 2025 |
 | Status | Early Access |
 | Developers | Keep Games |
 | US price snapshot | $8.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

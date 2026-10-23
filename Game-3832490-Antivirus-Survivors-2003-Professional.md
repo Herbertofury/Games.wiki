@@ -10,15 +10,13 @@ The family computer is infected again and it’s your job to fend off waves of v
 |:--|:--|
 | Collection | Bullet heaven |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 97.8% |
+| Review count | 1,436 |
 | Steam release date | Sep 28, 2026 |
 | Status | Released |
 | Developers | Shaun Hammond Business Solutions Limited |
 | US price snapshot | $5.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

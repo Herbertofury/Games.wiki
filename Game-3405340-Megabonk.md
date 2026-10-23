@@ -9,16 +9,14 @@ Smash your way through endless waves of enemies and grow absurdly powerful! Grab
 | Field | Value |
 |:--|:--|
 | Collection | Bullet heaven |
-| Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Recommendation | 9/10 |
+| Steam positive reviews | 94.2% |
+| Review count | 107,226 |
 | Steam release date | Sep 18, 2025 |
 | Status | Released |
 | Developers | vedinad |
 | US price snapshot | $9.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
-
-> **Check before buying:** Small review sample; Review refresh unavailable
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
 ## Official media
 

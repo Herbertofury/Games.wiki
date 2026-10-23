@@ -10,15 +10,15 @@ Use steampunk weaponry to vanquish the legions of evil and survive until the clo
 |:--|:--|
 | Collection | Zombies & horror |
 | Recommendation | 7/10 |
-| Steam positive reviews | Unknown |
-| Review count | 0 |
+| Steam positive reviews | 84.4% |
+| Review count | 96 |
 | Steam release date | May 31, 2023 |
 | Status | Released |
 | Developers | Retro Dreamer |
 | US price snapshot | $4.99 |
-| Last verified | 2026-10-23T03:17:40.932701+00:00 |
+| Last verified | 2026-10-23T03:38:48.963323+00:00 |
 
-> **Check before buying:** Small review sample; Review refresh unavailable
+> **Check before buying:** Small review sample
 
 ## Official media
 
