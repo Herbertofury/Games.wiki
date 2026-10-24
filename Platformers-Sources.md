@@ -162,7 +162,7 @@
     "steam:334940"
   ],
   "reviewRefreshGaps": [],
-  "datasetHash": "62980fc8d4478615541ae5db8fb482090a36ded36ac98c5ec58f0125577555bc",
+  "datasetHash": "d6cc5af4cf970022b84b7f3c011176426e877e86798f7b3599ca540123a0b4b1",
   "claimLimits": [
     "Not an exhaustive inventory of all platformers.",
     "Not a hands-on playtest or completion claim.",
